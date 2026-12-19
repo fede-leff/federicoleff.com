@@ -1,17 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Federico Leff. The whole is the job.</title>
   <rect width="1200" height="630" fill="#111411"/>
-  <circle cx="1040" cy="90" r="280" fill="#b64031" opacity=".2"/>
-  <g stroke="#f1eee5" opacity=".08">
-    <path d="M0 105h1200M0 210h1200M0 315h1200M0 420h1200M0 525h1200"/>
-    <path d="M200 0v630M400 0v630M600 0v630M800 0v630M1000 0v630"/>
-  </g>
+  <circle cx="1060" cy="100" r="300" fill="#9f3426" opacity=".22"/>
+  <g stroke="#f1eee5" opacity=".08"><path d="M0 105h1200M0 210h1200M0 315h1200M0 420h1200M0 525h1200M200 0v630M400 0v630M600 0v630M800 0v630M1000 0v630"/></g>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="72" y="84" fill="#df8373" font-size="20" font-weight="700" letter-spacing="4">FEDERICO “FREDDY” LEFF</text>
-    <text x="72" y="152" fill="#aaa69d" font-size="18" letter-spacing="3">COMMERCIAL + OPERATING EXECUTIVE</text>
-    <text x="72" y="302" fill="#f1eee5" font-family="Georgia, Times New Roman, serif" font-size="74">I build growth the</text>
-    <text x="72" y="390" fill="#f1eee5" font-family="Georgia, Times New Roman, serif" font-size="74">operation can <tspan fill="#df8373" font-style="italic">keep.</tspan></text>
-    <line x1="72" y1="455" x2="1128" y2="455" stroke="#f1eee5" opacity=".22"/>
-    <text x="72" y="515" fill="#c9c3b7" font-size="22">Revenue · Supply Chain · Manufacturing · Logistics · Governance</text>
-    <text x="72" y="566" fill="#b9975b" font-size="18" font-weight="700" letter-spacing="3">FEDERICOLEFF.COM</text>
+    <text x="72" y="91" fill="#f0a18f" font-size="20" font-weight="700" letter-spacing="4">FEDERICO “FREDDY” LEFF</text>
+    <text x="72" y="154" fill="#c9c3b7" font-size="18" letter-spacing="3">EXECUTIVE LEADERSHIP</text>
+    <text x="68" y="320" fill="#f1eee5" font-family="Georgia, Times New Roman, serif" font-size="95">The whole is</text>
+    <text x="68" y="415" fill="#f0a18f" font-family="Georgia, Times New Roman, serif" font-size="95" font-style="italic">the job.</text>
+    <line x1="72" y1="465" x2="1128" y2="465" stroke="#f1eee5" opacity=".28"/>
+    <text x="72" y="516" fill="#c9c3b7" font-size="22">Commercial leadership · Operations · Supply chain</text>
+    <text x="72" y="568" fill="#b9975b" font-size="18" font-weight="700" letter-spacing="3">FEDERICOLEFF.COM</text>
   </g>
 </svg>
