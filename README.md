@@ -1,10 +1,10 @@
 # FedericoLeff.com
 
-Public executive landing page for Federico “Freddy” Leff.
+Personal website for Federico “Freddy” Leff.
 
 ## Purpose
 
-Provide employers, recruiters, operating partners, and application reviewers with a fast, public, unauthenticated overview of Federico's commercial and operating background, point of view, availability, and contact information.
+Communicate Federico's personal philosophy and professional range across commercial leadership, operational leadership, and sourcing and supply chain, with concise career context and selected career milestones. The website complements LinkedIn and application-specific résumés rather than duplicating them.
 
 ## Publishing
 
@@ -16,13 +16,12 @@ Provide employers, recruiters, operating partners, and application reviewers wit
 
 The uppercase `CNAME` file must remain in the repository root.
 
-## Canonical contact
+## Contact
 
 - Email: `federico@federicoleff.com`
-- Phone: `858-744-2700`
 - LinkedIn: `https://www.linkedin.com/in/federico-leff-25b613108/`
-- KIT55 Soma: `https://kit55soma.com/`
+- KIT55 SOMA: `https://kit55soma.com/`
 
 ## Design and content rule
 
-This is an employer-facing credibility page, not a résumé duplicate. Keep claims broad, defensible, current, and consistent with the SOMA 2.0 Living Canon.
+Preserve the editorial visual identity, accessible responsive layout, and accurate career chronology. Keep claims broad, defensible, current, and consistent with approved career records. Do not imply a job search or include private evidence or unpublished contact details.
